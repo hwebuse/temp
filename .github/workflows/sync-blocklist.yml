@@ -2,12 +2,12 @@ name: Sync bufanche privacy blocklists
 
 on:
   schedule:
-    # 默认：每 3 天一次（UTC 20:00 ≈ 北京时间 04:00）
+    # 默认：每周一次（每周一北京时间 04:00 ≈ 周日 UTC 20:00）
     # 如需修改频率，替换下方 cron 即可：
     #   每天：  '0 20 * * *'
     #   每 3 天：'0 20 */3 * *'
     #   每周：  '0 20 * * 0'
-    - cron: '0 20 */3 * *'
+    - cron: '0 20 * * 0'
   workflow_dispatch:
 
 permissions:
